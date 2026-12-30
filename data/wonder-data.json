@@ -11,7 +11,7 @@
    "id": "strength",
    "title": "כוח וחיטוב",
    "line": "משקולות, סופר-סטים ועבודה ממוקדת. מקסימום עבודה במינימום זמן.",
-   "media": "assets/media/strength"
+   "media": null
   },
   {
    "id": "cardio",
@@ -29,7 +29,7 @@
    "id": "mom",
    "title": "אמהות ונערות",
    "line": "חוזרות לכושר אחרי לידה, עם התינוק בעגלה, וחוגים לנערות.",
-   "media": "assets/media/mom"
+   "media": null
   }
  ],
  "branches": [
