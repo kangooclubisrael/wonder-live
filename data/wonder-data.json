@@ -1,0 +1,321 @@
+{
+ "synced_at": "2026-12-14T06:50:05+00:00",
+ "groups": [
+  {
+   "id": "kangoo",
+   "title": "קנגו",
+   "line": "קופצות, מזיעות ועפות באוויר, בנעליים שמורידות את העומס מהברכיים ומהגב.",
+   "media": null
+  },
+  {
+   "id": "strength",
+   "title": "כוח וחיטוב",
+   "line": "משקולות, סופר-סטים ועבודה ממוקדת. מקסימום עבודה במינימום זמן.",
+   "media": "assets/media/strength"
+  },
+  {
+   "id": "cardio",
+   "title": "דופק ומסיבה",
+   "line": "אינטרוולים, היפ הופ ואירובי. חצי מסיבה, חצי אימון.",
+   "media": null
+  },
+  {
+   "id": "pilates",
+   "title": "פילאטיס וליבה",
+   "line": "התנגדות, שליטה וטווחי תנועה. הפילאטיס המוכר עם הטוויסט של WONDER.",
+   "media": null
+  },
+  {
+   "id": "mom",
+   "title": "אמהות ונערות",
+   "line": "חוזרות לכושר אחרי לידה, עם התינוק בעגלה, וחוגים לנערות.",
+   "media": "assets/media/mom"
+  }
+ ],
+ "branches": [
+  {
+   "id": "ks",
+   "name": "נתניה- קרית השרון",
+   "address": "פנחס בלקני 6, נתניה"
+  },
+  {
+   "id": "iy",
+   "name": "נתניה- עיר ימים",
+   "address": "נתניה- עיר ימים"
+  }
+ ],
+ "classes": [
+  {
+   "name": "Triple A",
+   "group": "strength",
+   "sub": "Abs · Arms · Ass",
+   "desc": "מתמקד בדיוק באזורים החשובים לנו: בטן, ידיים וישבן. משלב עבודת משקל גוף ומשקולות. עבודה ממוקדת ויעילה, ללא קפיצות, מתאים לכל הרמות.",
+   "tags": [
+    "nojump",
+    "str"
+   ],
+   "variants": [],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "Kangoo Power",
+   "group": "kangoo",
+   "sub": "אימון כזה עוד לא ניסית",
+   "desc": "נעלי ה-Kangoo Jumps מקורן בעולם הפיזיותרפיה ומפחיתות את העומס מהברכיים והגב. אימון אירובי אינטנסיבי בדופק גבוה עם מוזיקה קצבית, למי שאוהבת להזיע, להשתולל ולעוף באוויר. הנעליים שוקלות כ-3 ק״ג ומגבירות את שריפת הקלוריות. מומלץ להביא גרביים גבוהות ועבות.",
+   "tags": [
+    "hi"
+   ],
+   "variants": [
+    "מתחילות",
+    "מתקדמות"
+   ],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "STRONG",
+   "group": "strength",
+   "sub": "משקלים כבדים",
+   "desc": "אימון כוח ממוקד לחיזוק וחיטוב כל השרירים. אימון אינטנסיבי עם משקלים כבדים: מקסימום עבודה במינימום זמן.",
+   "tags": [
+    "str"
+   ],
+   "variants": [],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "Wonder Core",
+   "group": "pilates",
+   "sub": "פילאטיס עם הטוויסט של Wonder",
+   "desc": "לחטב, לחזק, להאריך את השרירים ולהגדיל את טווחי התנועה בעת ובעונה אחת. הפילאטיס המוכר והאהוב עם הטוויסט של WONDER.",
+   "tags": [
+    "core"
+   ],
+   "variants": [],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "פילאטיס מכשירים",
+   "group": "pilates",
+   "sub": null,
+   "desc": null,
+   "tags": [
+    "core",
+    "teen"
+   ],
+   "variants": [
+    "נערות"
+   ],
+   "branches": [
+    "iy"
+   ]
+  },
+  {
+   "name": "Wonder Power",
+   "group": "strength",
+   "sub": "אימון כוח בסופר-סטים",
+   "desc": "אימון כוח המבוסס על סופר-סטים: עבודה ממוקדת לכל שרירי הגוף, שתאתגר גם את החזקות במיוחד.",
+   "tags": [
+    "str"
+   ],
+   "variants": [],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "Wonder Mom",
+   "group": "mom",
+   "sub": "חוזרות לכושר אחרי לידה",
+   "desc": "אימון לאימהות טריות לשיקום וחיזוק רצפת האגן, חיזוק הגוף וחזרה הדרגתית לכושר. אפשר להביא תינוקות במנשא או בעגלה, עד גיל זחילה בלבד.",
+   "tags": [
+    "core",
+    "mom"
+   ],
+   "variants": [],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "TABATA",
+   "group": "cardio",
+   "sub": "אינטרוולים קצרים ועצימים",
+   "desc": "אימון אינטרוולים קצר ועצים המשלב כוח ואירובי. בגרסת Baby Friendly אפשר להגיע עם תינוקות עד גיל זחילה, במנשא או בעגלה.",
+   "tags": [
+    "hi",
+    "mom"
+   ],
+   "variants": [
+    "Baby Friendly"
+   ],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "Wonder HIIT",
+   "group": "cardio",
+   "sub": "חצי מסיבה, חצי אימון",
+   "desc": "שילוב של מוזיקת היפ הופ, אירובי ואימון כוח.",
+   "tags": [
+    "hi"
+   ],
+   "variants": [],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "Unique 360",
+   "group": "cardio",
+   "sub": "אימון מעגלי",
+   "desc": "אימון מעגלי המשלב תרגילי כוח ואירובי. עבודה עצימה על כל שרירי הגוף תוך פיתוח סיבולת לב-ריאה. מומלץ למי שמחפשת חיטוב, דופק גבוה ודינמיקה קבוצתית באווירת Wonder.",
+   "tags": [
+    "hi"
+   ],
+   "variants": [],
+   "branches": [
+    "iy",
+    "ks"
+   ]
+  },
+  {
+   "name": "Wonder Girl",
+   "group": "mom",
+   "sub": "חוג נערות",
+   "desc": "חוג נערות פעמיים בשבוע: אימון פונקציונלי ואירובי.",
+   "tags": [
+    "teen"
+   ],
+   "variants": [],
+   "branches": [
+    "iy"
+   ]
+  },
+  {
+   "name": "50/50",
+   "group": "cardio",
+   "sub": "כוח ואירובי",
+   "desc": "אימון בעצימות גבוהה שמתחלק לשני אזורי עבודה, כוח ואירובי, כמעט בלי מנוחות. שריפת הקלוריות נמשכת גם אחרי האימון. למי שאוהבת להתאמן באווירת כאסח!",
+   "tags": [
+    "hi",
+    "str"
+   ],
+   "variants": [],
+   "branches": [
+    "iy"
+   ]
+  },
+  {
+   "name": "SWEAT",
+   "group": "cardio",
+   "sub": "להוציא את המיץ",
+   "desc": "אימון בדופק גבוה עם משקל גוף ואביזרים, שמחזק את כל הגוף ומשפר כושר. למי שאוהבת להזיע ולהוציא מעצמה את המיץ.",
+   "tags": [
+    "hi"
+   ],
+   "variants": [],
+   "branches": [
+    "iy"
+   ]
+  }
+ ],
+ "coaches": [
+  {
+   "name": "ענבר מייזלס",
+   "role": null,
+   "bio": "הפכה את האהבה לאימונים פונקציונליים ואירוביים למקצוע. בחרה לאמן ב-Wonder כי זה סטודיו שמעצים ומחזק נשים, עם מלא חיוכים ואנרגיות טובות.",
+   "photo": "assets/coaches/fd00bb5517.jpg",
+   "classes": [
+    "50/50",
+    "Kangoo Power",
+    "STRONG",
+    "SWEAT",
+    "TABATA",
+    "Triple A",
+    "Wonder Core",
+    "Wonder Mom",
+    "Wonder Power"
+   ]
+  },
+  {
+   "name": "תאיר פרץ",
+   "role": null,
+   "bio": null,
+   "photo": "assets/coaches/3156da4df9.jpg",
+   "classes": [
+    "Kangoo Power",
+    "TABATA",
+    "Triple A",
+    "Unique 360",
+    "Wonder Core",
+    "Wonder Girl",
+    "Wonder HIIT",
+    "Wonder Mom",
+    "Wonder Power",
+    "פילאטיס מכשירים"
+   ]
+  },
+  {
+   "name": "קרינה ארג'ואן",
+   "role": null,
+   "bio": null,
+   "photo": "assets/coaches/6b1b6350ba.jpg",
+   "classes": [
+    "STRONG",
+    "TABATA",
+    "Triple A",
+    "Unique 360"
+   ]
+  },
+  {
+   "name": "ליזה חזן",
+   "role": "מייסדת Wonder",
+   "bio": "הקימה את Wonder כדי ליצור סטודיו שמותאם בדיוק לצרכים של נשים, עם אימונים שמאתגרים כל פעם מחדש. Train Different.",
+   "photo": "assets/coaches/772a0bedea.jpg",
+   "classes": [
+    "Kangoo Power",
+    "Triple A",
+    "Unique 360",
+    "Wonder HIIT",
+    "Wonder Mom"
+   ]
+  },
+  {
+   "name": "דנה וגנר",
+   "role": null,
+   "bio": null,
+   "photo": "assets/coaches/ad54a1ed97.jpg",
+   "classes": [
+    "Triple A",
+    "Wonder Girl"
+   ]
+  },
+  {
+   "name": "גל פרץ",
+   "role": null,
+   "bio": null,
+   "photo": "assets/coaches/941a98a6f7.jpg",
+   "classes": [
+    "STRONG",
+    "Triple A"
+   ]
+  }
+ ]
+}
