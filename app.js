@@ -32,9 +32,8 @@
       $("panel").setAttribute("aria-labelledby", "tab-" + g.id);
       const rows = D.classes.filter((c) => c.group === g.id).map((c) => {
         const where = c.branches.length > 1 ? "בשני הסניפים" : "רק ב" + (BR[c.branches[0]] || "סטודיו");
-        const chips = [`<span class="chip k">${where}</span>`]
-          .concat(c.tags.map((t) => `<span class="chip">${TAGS[t] || t}</span>`))
-          .concat(c.variants.map((v) => `<span class="chip">${esc(v)}</span>`)).join("");
+        const labels = [...new Set([...c.tags.map((t) => TAGS[t] || t), ...c.variants])];
+        const chips = [`<span class="chip k">${where}</span>`].concat(labels.map((l) => `<span class="chip">${esc(l)}</span>`)).join("");
         return `<li><details><summary><span class="cn">${esc(c.name)}</span><span class="cs">${esc(c.sub || "")}</span><span class="plus" aria-hidden="true">+</span></summary>
           <div class="cd">${c.desc ? `<p>${esc(c.desc)}</p>` : ""}<div class="chips">${chips}</div><a class="go" href="#trial" data-cls="${esc(c.name)}">לאימון ניסיון ב-${esc(c.name)} ←</a></div></details></li>`;
       }).join("");
@@ -60,6 +59,7 @@
   const mb = document.querySelector(".menu-btn"), menu = $("menu");
   if (mb) {
     mb.addEventListener("click", () => { const o = menu.classList.toggle("open"); mb.setAttribute("aria-expanded", o); });
+    document.addEventListener("keydown", (e) => { if (e.key === "Escape" && menu.classList.contains("open")) { menu.classList.remove("open"); mb.setAttribute("aria-expanded", "false"); mb.focus(); } });
     menu.addEventListener("click", (e) => { if (e.target.closest("a")) { menu.classList.remove("open"); mb.setAttribute("aria-expanded", "false"); } });
   }
 
